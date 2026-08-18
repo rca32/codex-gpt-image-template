@@ -1,4 +1,4 @@
-# codex-gpt-image-template
+# template-codex-image-workflow
 
 Codex에서 짧은 이미지 요청을 제작용 프롬프트로 확장하고, 검증·이미지 생성·파일 저장까지 한 번에 처리하는 템플릿 저장소입니다.
 
