@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "skills": {
+    "bro": {
+      "source": "rca32/skills",
+      "sourceType": "github",
+      "skillPath": "skills/bro/SKILL.md",
+      "computedHash": "094ae84e861fe3c04148eef3e1ea75e42d2c0eec6f6592616f10c0cf95c4eeae"
+    },
+    "first-principles": {
+      "source": "rca32/skills",
+      "sourceType": "github",
+      "skillPath": "skills/first-principles/SKILL.md",
+      "computedHash": "270b5b1c88b1c6eb2a951d93c5dbfafb5db7f5ec851f0ae705bb77af3f954772"
+    },
+    "image-prompt": {
+      "source": "gongnyang/gongnyang-prompt-kit",
+      "ref": "main",
+      "sourceType": "github",
+      "skillPath": "skills/image-prompt/SKILL.md",
+      "computedHash": "dd28affd698446f7117909ba67bd8d24034cebaea52f42f518ae8f474d9c4116"
+    },
+    "writing-great-skills": {
+      "source": "rca32/skills",
+      "sourceType": "github",
+      "skillPath": "skills/writing-great-skills/SKILL.md",
+      "computedHash": "736390c45e2b727c67b1885170350964a6e913e652fa3a63d0983b17853f29e0"
+    }
+  }
+}

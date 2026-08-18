@@ -1,0 +1,19 @@
+# 1. Scene:
+2026년 서울의 비 내린 심야 교차로를 배경으로 한 photorealistic 수직형 버디 액션 코미디 영화 포스터. 완전히 새로운 가상의 한국인 형사 두 명이 서로 등을 맞댄 채 정면을 응시한다. 왼쪽은 구겨진 차콜 수트와 느슨한 넥타이를 입은 노련한 강력계 형사, 오른쪽은 짧은 테크 재킷과 실용적인 홀스터를 착용한 기민한 신참 형사다. 두 사람의 표정에는 팽팽한 신경전과 한 박자 늦게 터지는 유머가 함께 보인다. 젖은 아스팔트 위 적색 경광 반사, 날아가는 사건 서류 세 장, 글자 없는 형광 노랑 증거 리본이 대각선 동선을 만든다. 인물은 오직 두 명이며, 얼굴은 완전히 독창적으로 설계된 가상 비연예인 외모다. 상단과 하단에 타이틀을 위한 정돈된 여백을 두고 스마트폰 화면에서도 즉시 읽히는 구도로 구성한다. natural skin texture, visible pores, subtle film grain.
+
+# 2. Camera:
+약한 로우 앵글의 미디엄 풀숏, 두 인물은 중앙에서 비대칭 V자 실루엣을 만들고 가장자리 원근은 부드럽게 벌어지며 배경은 촉촉한 보케로 떨어진다.
+
+# 3. Lighting:
+5600K 차가운 가로등 키라이트와 3200K 적색 측면광, key:fill 2:1, 젖은 윤곽을 따라 얇은 시안 림라이트와 선명한 바닥 반사.
+
+# 4. Color grading:
+차콜과 전기 시안 중심, 경광 레드와 증거 리본 옐로 포인트, 팔레트 #101820 #00C2D7 #FF3B30 #F6D44A #E8EDF2.
+
+# 5. Texture/Medium:
+실사 영화 사진 위 미세한 망점, 반투명 컬러 블록, 유광 인쇄 잉크 번짐을 절제해 겹친 2026년형 디지털-프린트 하이브리드 질감.
+
+# 6. Text-in-image:
+headline "투캅스"를 하단 중앙에 캔버스 폭 62% 크기의 black weight 기하학적 한글 산세리프로, tight kerning, #E8EDF2, 인물 다리 앞뒤로 일부가 교차하는 깊이감; subhead "싸우고, 웃고, 끝까지 잡는다"를 좌상단에 headline의 18% 크기 medium weight 산세리프로, wide letter-spacing, #F6D44A. All text appears once, perfectly legible — no duplicate text, no extra words, no invented glyphs, no watermark.
+
+AR 2:3
